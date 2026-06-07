@@ -140,12 +140,10 @@ body, p, li, div, span, a, h1, h2, h3, h4, h5, h6,
     color: #ffffff !important;
 }
 
-/* Но ссылки и акцентные элементы оставляем аквамариновыми */
 a, .navbar-brand, .card-title, h1, .badge, .alert-info {
     color: #64ffda !important;
 }
 
-/* Таблица внутри — оставляем читаемой, чёрный текст на белом фоне */
 .table td {
     color: #000000 !important;
     background-color: #ffffff !important;
@@ -154,4 +152,33 @@ a, .navbar-brand, .card-title, h1, .badge, .alert-info {
 .table th {
     color: #0a192f !important;
     background-color: #64ffda !important;
+}
+.table td {
+    color: #000000 !important;
+    background-color: #ffffff !important;
+}
+
+.table th {
+    color: #000000 !important;
+    background-color: #e9ecef !important;
+}
+
+.table td a, .table td span {
+    color: #000000 !important;
+}
+
+.table td .badge {
+    color: #000000 !important;
+    background-color: #d4edda !important;
+}
+.btn-primary {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+    color: #ffffff !important;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7 !important;
+    border-color: #0b5ed7 !important;
+    color: #ffffff !important;
 }
