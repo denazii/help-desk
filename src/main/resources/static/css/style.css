@@ -190,7 +190,6 @@ a, .navbar-brand, .card-title, h1, .badge, .alert-info {
     border-radius: 5px;
 }
 
-/* Кнопки на странице благодарности */
 .alert-success + .d-flex .btn-primary,
 .d-flex .btn-primary {
     background-color: #00ff88 !important;
@@ -208,4 +207,13 @@ a, .navbar-brand, .card-title, h1, .badge, .alert-info {
 .d-flex .btn-outline-primary:hover {
     background-color: #00ff88 !important;
     color: #000000 !important;
+}
+.badge,
+span.badge,
+.badge-secondary,
+.bg-secondary {
+    background-color: #00ff88 !important;
+    color: #000000 !important;
+    font-weight: bold !important;
+    border: 1px solid #00ff88;
 }
